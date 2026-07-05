@@ -1,0 +1,10 @@
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f7fafc;
+  color: #111827;
+}
+
+#root {
+  padding: 2rem;
+}

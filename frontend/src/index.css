@@ -1,16 +1,10 @@
 body {
-  background-color: #f4f6f9;
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  background: #f7fafc;
+  color: #111827;
 }
 
-.card {
-  border-radius: 0.6rem;
-}
-
-.navbar-brand {
-  letter-spacing: 0.5px;
-}
-
-.table th {
-  font-weight: 600;
-  font-size: 0.9rem;
+#root {
+  padding: 2rem;
 }

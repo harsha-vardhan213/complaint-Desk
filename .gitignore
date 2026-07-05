@@ -1,14 +1,27 @@
-# Node.js dependencies
-/node_modules
-/backend/node_modules
-/frontend/node_modules
+# Dependencies
+node_modules/
+Backend/node_modules/
+Frontend/node_modules/
+backend/node_modules/
+frontend/node_modules/
+
+# Build output
+dist/
+build/
+Backend/dist/
+Frontend/dist/
+backend/dist/
+frontend/dist/
+backend/build/
+frontend/build/
 
 # Environment files
 .env
-/backend/.env
-/frontend/.env
-.env.local
-.env.*.local
+.env.*
+Backend/.env
+Frontend/.env
+backend/.env
+frontend/.env
 
 # Logs
 npm-debug.log*
@@ -17,17 +30,11 @@ yarn-error.log*
 pnpm-debug.log*
 *.log
 
-# Build output
-/dist
-/build
-/frontend/dist
-/frontend/build
-/backend/dist
-
-# OS files
+# OS/editor files
 .DS_Store
 Thumbs.db
-
-# IDE/editor directories
 .vscode/
 .idea/
+
+# Test coverage
+coverage/
